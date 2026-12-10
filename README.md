@@ -40,7 +40,7 @@ A tabela da Base dos Dados não inclui 1.270 dos 25.734 estudantes presentes no 
 1. No seu Google Drive, crie uma pasta chamada `dissertacao` em "Meu Drive".
 2. Baixe deste repositório o arquivo `saeb2023_mt_bruta_completa.csv` e coloque-o nessa pasta.
 3. Abra os notebooks no Google Colab (em [colab.research.google.com](https://colab.research.google.com), menu **Arquivo → Fazer upload de notebook**).
-4. Execute os notebooks **na ordem**, de 01 a 07.(o 08 é opcional e exige baixar o zip do SAEB 2023 do INEP) O notebook 01 gera a base analítica que todos os outros usam. Em cada um, use **Ambiente de execução → Executar tudo** e autorize o acesso ao Drive quando o Colab pedir.
+4. Execute os notebooks **na ordem**, de 01 a 07 (o 08 é opcional e exige baixar o zip do SAEB 2023 do INEP). O notebook 01 gera a base analítica que todos os outros usam. Em cada um, use **Ambiente de execução → Executar tudo** e autorize o acesso ao Drive quando o Colab pedir.
 5. As tabelas (planilhas `.xlsx`) e as figuras (`.png`) são salvas na pasta `dissertacao`.
 
 O notebook 04 leva de 8 a 15 minutos para rodar. Os demais levam poucos minutos.
