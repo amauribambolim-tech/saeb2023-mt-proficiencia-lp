@@ -22,6 +22,7 @@ O objetivo é permitir que qualquer pessoa confira e reproduza todas as tabelas 
 |`05_resiliencia.ipynb`|Resiliência acadêmica com o INSE do INEP|
 |`06_validade_q23b.ipynb`|Verificação da validade da resposta ao item Q23b (estilos de resposta)|
 |`07_analises_complementares.ipynb`|Níveis de proficiência, língua falada em casa e outras análises complementares|
+|`08_sensibilidade_cobertura.ipynb`|Cobertura da base (INEP × Base dos Dados) e análise de sensibilidade|
 |`requirements.txt`|Bibliotecas Python usadas|
 |`index.html`|Painel interativo com os principais resultados (publicado pelo GitHub Pages)|
 
@@ -38,7 +39,7 @@ Recorte: Mato Grosso, escolas públicas, prova de Língua Portuguesa, estudantes
 1. No seu Google Drive, crie uma pasta chamada `dissertacao` em "Meu Drive".
 2. Baixe deste repositório o arquivo `saeb2023_mt_bruta_completa.csv` e coloque-o nessa pasta.
 3. Abra os notebooks no Google Colab (em [colab.research.google.com](https://colab.research.google.com), menu **Arquivo → Fazer upload de notebook**).
-4. Execute os notebooks **na ordem**, de 01 a 07. O notebook 01 gera a base analítica que todos os outros usam. Em cada um, use **Ambiente de execução → Executar tudo** e autorize o acesso ao Drive quando o Colab pedir.
+4. Execute os notebooks **na ordem**, de 01 a 07.(o 08 é opcional e exige baixar o zip do SAEB 2023 do INEP) O notebook 01 gera a base analítica que todos os outros usam. Em cada um, use **Ambiente de execução → Executar tudo** e autorize o acesso ao Drive quando o Colab pedir.
 5. As tabelas (planilhas `.xlsx`) e as figuras (`.png`) são salvas na pasta `dissertacao`.
 
 O notebook 04 leva de 8 a 15 minutos para rodar. Os demais levam poucos minutos.
