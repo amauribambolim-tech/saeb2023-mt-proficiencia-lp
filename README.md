@@ -33,6 +33,7 @@ Os notebooks estão salvos com os resultados já calculados. Para ver as tabelas
 Os dados são os microdados públicos do SAEB 2023, divulgados pelo INEP e disponibilizados pela [Base dos Dados](https://basedosdados.org) (tabela `basedosdados.br_inep_saeb.aluno_em_34ano`). Os códigos de escola, turma e estudante são mascarados pelo próprio INEP, e não há nenhuma informação que permita identificar pessoas.
 
 Recorte: Mato Grosso, escolas públicas, prova de Língua Portuguesa, estudantes presentes, 3ª série do Ensino Médio e 4ª série do Ensino Médio integrado.
+
 A tabela da Base dos Dados não inclui 1.270 dos 25.734 estudantes presentes no arquivo original do INEP, todos sem INSE calculado. O notebook 08 documenta essa diferença e mostra que as associações principais se mantêm quando esses estudantes são incluídos.
 
 ## Como reproduzir no Google Colab
